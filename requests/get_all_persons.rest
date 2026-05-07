@@ -8,3 +8,6 @@ Content-Type: application/json
   "name": "Noam",
   "number": "12345"
 }
+
+###
+GET http://localhost:3001/api/personss
